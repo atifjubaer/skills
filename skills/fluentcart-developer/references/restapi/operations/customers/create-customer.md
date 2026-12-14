@@ -31,7 +31,7 @@ Create a new customer record. Automatically links to an existing WordPress user 
     "first_name": {
       "type": "string",
       "maxLength": 255,
-      "description": "Customer first name. Required when store is not configured for full name mode."
+      "description": "Customer first name. Required when the First Name or Last Name checkout field is turned on (Settings > Checkout Fields)."
     },
     "last_name": {
       "type": "string",
@@ -41,7 +41,7 @@ Create a new customer record. Automatically links to an existing WordPress user 
     "full_name": {
       "type": "string",
       "maxLength": 255,
-      "description": "Customer full name. Required when store is configured for full name mode. Automatically split into first_name and last_name."
+      "description": "Customer full name. Required unless the First Name or Last Name checkout field is turned on (Settings > Checkout Fields). Automatically split into first_name and last_name."
     },
     "city": {
       "type": "string",

@@ -39,7 +39,7 @@ Update an existing customer. If the customer is linked to a WordPress user, the 
     "first_name": {
       "type": "string",
       "maxLength": 255,
-      "description": "Customer first name. Required when store is not configured for full name mode."
+      "description": "Customer first name. Required when the First Name or Last Name checkout field is turned on (Settings > Checkout Fields)."
     },
     "last_name": {
       "type": "string",
@@ -49,7 +49,7 @@ Update an existing customer. If the customer is linked to a WordPress user, the 
     "full_name": {
       "type": "string",
       "maxLength": 255,
-      "description": "Customer full name. Required when store is configured for full name mode."
+      "description": "Customer full name. Required unless the First Name or Last Name checkout field is turned on (Settings > Checkout Fields)."
     },
     "city": {
       "type": "string",

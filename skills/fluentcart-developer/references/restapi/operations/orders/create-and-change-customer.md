@@ -30,7 +30,7 @@ Create a new customer and immediately assign them to the order. Combines custome
   "properties": {
     "first_name": {
       "type": "string",
-      "description": "Customer first name (max 255 chars). Required if full name mode is disabled"
+      "description": "Customer first name (max 255 chars). Required when the First Name or Last Name checkout field is turned on (Settings > Checkout Fields)"
     },
     "last_name": {
       "type": "string",
@@ -38,7 +38,7 @@ Create a new customer and immediately assign them to the order. Combines custome
     },
     "full_name": {
       "type": "string",
-      "description": "Customer full name (max 255 chars). Required if full name mode is enabled"
+      "description": "Customer full name (max 255 chars). Required unless the First Name or Last Name checkout field is turned on (Settings > Checkout Fields)"
     },
     "email": {
       "type": "string",
