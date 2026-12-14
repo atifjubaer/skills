@@ -106,15 +106,15 @@ Create a new discount coupon.
       "properties": {
         "min_purchase_amount": {
           "type": "number",
-          "description": "Minimum purchase amount in store currency (auto-converted to cents)"
+          "description": "Minimum purchase amount. Send it in store currency (e.g. 20.00). It is stored and returned in cents (2000)."
         },
         "max_discount_amount": {
           "type": "number",
-          "description": "Maximum discount cap in store currency (auto-converted to cents)"
+          "description": "Maximum discount cap. Send it in store currency (e.g. 50.00). It is stored and returned in cents (5000)."
         },
         "max_purchase_amount": {
           "type": "number",
-          "description": "Maximum purchase amount allowed"
+          "description": "Maximum purchase amount. Sent, stored and returned in store currency (e.g. 50.00); it is not converted to cents. 0 means no limit."
         },
         "apply_to_whole_cart": {
           "type": "string",

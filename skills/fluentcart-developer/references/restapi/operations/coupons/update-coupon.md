@@ -106,7 +106,7 @@ Update an existing coupon. Accepts the same fields as Create Coupon. The code un
     },
     "conditions": {
       "type": "object",
-      "description": "Coupon conditions and restrictions"
+      "description": "Coupon conditions and restrictions. Same fields and units as Create Coupon. The object is replaced as a whole: a field left out is reset to its default, so send every condition you want to keep. A coupon you read returns min_purchase_amount and max_discount_amount in cents; convert them to store currency before you send them back."
     }
   },
   "example": {

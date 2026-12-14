@@ -79,7 +79,7 @@ Note the slug: the class is `Cod`, but it registers as `offline_payment`.
 
 These are **not** in the core or Pro codebase. `AddonGatewaysHandler` holds an entry for each so the admin can offer installation, and the add-on plugin registers the gateway itself once active:
 
-`paystack`, `razorpay`, `mercado_pago`, `flutterwave`, `square`, `airwallex`, `sslcommerz`
+`paystack`, `razorpay`, `mercado_pago`, `flutterwave`, `square`, `airwallex`, `sslcommerz`, `stripe_managed_payments` ([Stripe Managed Payments](./stripe-managed-payments.md))
 
 Feature flags are declarative
 

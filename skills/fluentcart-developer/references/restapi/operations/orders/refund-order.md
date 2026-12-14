@@ -47,6 +47,10 @@ Process a full or partial refund for an order. Supports both gateway refunds and
         "cancelSubscription": {
           "type": "string",
           "description": "Set to `\"true\"` to cancel associated subscription"
+        },
+        "force_local": {
+          "type": "boolean",
+          "description": "Set to `true` to record the refund in FluentCart only, without calling the payment gateway. Use it to resend a refund that failed with `can_force_local: true`."
         }
       }
     }
